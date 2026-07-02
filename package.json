@@ -40,7 +40,7 @@
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "convex": "^1.31.7",
-    "lucide-react": "^0.564.0",
+    "lucide-react": "^1.21.0",
     "motion": "^12.34.0",
     "posthog-js": "^1.347.2",
     "radix-ui": "^1.4.3",
